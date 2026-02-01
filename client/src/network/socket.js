@@ -1,7 +1,6 @@
 import { io } from "socket.io-client";
 
-export const socket = io("http://localhost:5001");
-
+export const socket = io("https://collaborative-canvas-lshj.onrender.com");
 // single user identity for this browser/tab
 export const USER_ID = crypto.randomUUID();
 export const getRoomId = () => {
